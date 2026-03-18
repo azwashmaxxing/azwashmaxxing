@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AZWashMaxxing</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #111;
+}
+
+nav h1 span {
+  color: red;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+.hero img {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  margin: 15px 0;
+  color: #aaa;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff3333;
+}
+
+/* SERVICES */
+.services {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.service-box {
+  margin: 20px auto;
+  max-width: 400px;
+  padding: 20px;
+  background: #111;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.service-box:hover {
+  transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact {
+  background: #111;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+input, textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>AZWash<span>Maxxing</span></h1>
+</nav>
+
+<section class="hero">
+  <!-- PUT YOUR LOGO FILE NAME HERE -->
+  <img src="logo.png" alt="AZWashMaxxing Logo">
+  
+  <h2>Make Your Property Look Brand New</h2>
+  <p>Professional Power Washing in Arizona</p>
+  <a href="#contact" class="btn">Get a Quote</a>
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+
+  <div class="service-box">🏠 House Washing</div>
+  <div class="service-box">🚗 Driveway Cleaning</div>
+  <div class="service-box">🧱 Sidewalk & Patio</div>
+  <div class="service-box">🧼 Full Exterior Cleaning</div>
+
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+
+  <form onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required><br>
+    <input type="email" placeholder="Your Email" required><br>
+    <textarea placeholder="What do you need cleaned?" required></textarea><br>
+    <button type="submit">Send</button>
+  </form>
+
+  <p id="msg" style="margin-top:10px;"></p>
+</section>
+
+<footer>
+  <p>© 2026 AZWashMaxxing</p>
+</footer>
+
+<script>
+function sendMessage(e) {
+  e.preventDefault();
+  document.getElementById("msg").innerText = "Message sent! (connect this to email later)";
+}
+</script>
+
+</body>
+</html>
